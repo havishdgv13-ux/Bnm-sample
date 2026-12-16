@@ -1,4 +1,5 @@
-# Computer Networks Lab — Complete Detailed Exam Guide (`exp1`, `exp2`, `exp3`, `exp8`, `exp10`)
+# bnmc
+
 
 > **Exam-Ready Reference** for all 5 files in `e:\Downloads\New folder`, with **complete step-by-step instructions, explanations, expected outputs, troubleshooting, and viva/observation answers** for **Exp 1**, **Exp 2**, and **Exp 3**.
 
